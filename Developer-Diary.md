@@ -2,3 +2,6 @@ I thought it would be interesting to collect some of the decisions I made in the
 
 # Objectives for the game
 I am very passionate about using technology to address issues related to the [UN Sustainable Development Goals](https://sdgs.un.org/goals) and educating people about them. What better way to engage with issues of sustainability than through games? Of course, the issues facing Tucson, Arizona are very serious and can feel overwhelming...especially water shortages and increasing temperatures. I'm trying to strike a difficult balance: make a game that is challenging and impactful without leaving the player with no sense of hope. There are things we can do to address these issues and I want to explore them in this game, while also including a survival and exploration element. We'll see if I succeed.
+
+# Creating an inventory system
+One challenging aspect of the project has been creating an inventory system that feels organic. I want to be able to update the inventory without sending the player to a new passage to manage the inventory, taking the player out of the flow of the story.
