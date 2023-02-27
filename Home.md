@@ -1,4 +1,4 @@
-# Welcome to the Trapped in Tucson wiki!
+# Welcome to the _Trapped in Tucson_ wiki!
 
 _Trapped in Tucson_ was inspired by the [Dungeon 2023 challenge](https://seanmccoy.substack.com/p/dungeon23). I've been wanting to try my hand at a longer form interactive fiction game and &num;dungeon23 gave me an excuse. 
 
