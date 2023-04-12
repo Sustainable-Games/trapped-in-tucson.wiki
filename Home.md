@@ -10,6 +10,8 @@ I documented the design decisions I made in the process of creating the game in 
 
 Because I want this game to be based in sound science, I've also collected my sources and background data on the [Research](./Research) page.
 
+The game attempts to explore concepts related to the [Sustainable Development Goals](./Sustainable-Development-Goals).
+
 The latest version of the game will always be available on the [_Trapped in Tucson_ Git Page](https://sustainable-games.github.io/trapped-in-tucson/).
 
 I hope you enjoy the adventure. Please give me feedback at dan&commat;sustainable.games.
