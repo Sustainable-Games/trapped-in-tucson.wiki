@@ -19,3 +19,22 @@ Knowing how to use twine to check for health variables for each new passage help
 One thing that intrigues me about interactive fiction are good puzzles as part of the story and one thing that frustrates me are extraneous puzzles that don't advance the story line in any way. One of the challenges of _Trapped in Tucson_ (I hope) is finding out how to survive, and possibly even thrive, in the dystopic Tucson of the future. But I also want to have some mini-challenges that will take the form of puzzles. The challenge will be to make them interesting and challenging without being frustrating.
 
 I'm also thinking that events that happen to the protagonist should have an element of randomness to them, so that there is some replay value to the game even if the player follows the same path. This will be a bit challenging, but I think it will be worth it.
+
+# Outcomes and lessons
+**Spoiler Alert**
+There are some potential solutions to the climate crisis we find ourselves in and some dangers of not dealing with the issues. Outcomes in the game illustrate some of these solutions and issues. They are also intended to provide insight into some of the current science on the issues.
+
+The following are outcomes in the game and the reason I included them.
+
+## Negative outcomes
+There are a lot of bad things that can happen to the player in this future dystopic Tucson. Here are some of them.
+* Death from excessive heat exposure: The most deadly natural disaster in the United States is excessive heat. This will only get worse in the future if we stay on our current path. In the game, this outcome can occur when you can't find shelter from the heat. Before succumbing to the heat, you will start to notice physical and mental effects. This outcome is determined by the exposure variables.
+* Death from thirst: A human can survive much longer without food than without water - especially in hot, dry environments. Before succumbing to thirst, the player will start to notice physical and mental effects. This outcome is determined by the exposure variables.
+* Death from starvation: While a healthy human can live for an extended period of time without food, that time is reduced with exertion and exposure to environmental factors that demand greater calorie input. Prior to succumbing to hunger, the player will start to notice physical and mental effects. This outcome is determined by the exposure variables.
+* Death from violence: A threat in a city that has largely been abandoned is a breakdown in law-and-order and in established societal norms. There are situations where the player could be killed by hostile NPCs for a number of reasons - protecting their own property, trying to take the player's property, or outright hostility. The chance of being killed in a violent altercation can increase with increased exposure (decreased health).
+* Death by accident: In a city where the infrastructure is not being actively maintained, there is a risk of injury or death from falls or crushing injuries from structural failures.
+* Death by wild animal attack: While a hotter future city will have less wildlife that can survive the harsh conditions, there will be some hardy animals that can survive or even thrive. Some of these will be dangerous - either an immediate threat, like a mountain lion or a pack of coyotes, or a lingering threat, like snakebite or venomous spiders.
+* Death by natural disaster: Tucson is expected to be hotter and drier in the future but that doesn't mean there won't still be the possibility of severe storms - which could have high winds that down structures or trees, lightning storms that could cause electrocution or fires, or flash flooding in riverbeds and washes.
+
+## Positive outcomes
+Not every outcome in the game is negative. The player can discover some positive outcomes that illustrate possible adaptation strategies and positive aspects of human nature, especially when working together as a community.
