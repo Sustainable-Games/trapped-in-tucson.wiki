@@ -6,6 +6,8 @@ I didn't really want to make a dungeon crawler (though I do love a good dungeon 
 
 To me this really sounded like a story worth telling that could make for a compelling game. And, thus, _Trapped in Tucson_ was born.
 
+After putting the game on hiatus several times (a game is always more difficult to develop than planned for in the initial enthusiasm for the idea), I decided to try to finish it for the 2026 [Interactive Fiction Competition (IF Comp)](https://ifcomp.org/). There have actually been a number of developments since I initially worked on _Trapped in Tucson_ -- some good, some bad.
+
 I documented the design decisions I made in the process of creating the game in the [Developer Diary](./Developer-Diary).
 
 Because I want this game to be based in sound science, I've also collected my sources and background data on the [Research](./Research) page.
